@@ -2,6 +2,26 @@
 
 Página estática para seguir en [muspy](https://muspy.com) los artistas de una colección de Discogs o de una exportación de RateYourMusic.
 
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/muspy_import/)
+
+## Instalación
+
+No hace falta: usa la [versión pública](https://volteret4.github.io/muspy_import/). Para tener tu propia copia:
+
+```bash
+git clone https://github.com/volteret4/muspy_import.git && cd muspy_import
+```
+
+```bash
+python3 -m http.server 8000
+```
+
+Se abre en <http://localhost:8000>. Para leer una carpeta de música hay además una [app de escritorio](#app-de-escritorio).
+
+## Uso
+
+Abre <https://volteret4.github.io/muspy_import/>, sube tu CSV de Discogs o RateYourMusic, revisa los resultados dudosos y lanza el bookmarklet dentro de muspy.com con tu sesión iniciada.
+
 ## Cómo funciona
 
 1. El usuario sube uno o varios CSV:
@@ -40,9 +60,3 @@ gh repo create muspy_import --public --source . --push
 ```
 
 Después, en *Settings → Pages*, elige la rama `main` y la carpeta `/ (root)`.
-
-## Probar en local
-
-```bash
-python -m http.server 8000
-```
